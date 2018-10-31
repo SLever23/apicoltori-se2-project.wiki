@@ -9,6 +9,6 @@ Participants:
 * Michele Tessari
 * Edoardo Zacchi
 
-apiary: https://se2project1.docs.apiary.io
+apiary: https://apicoltorise2project.docs.apiary.io/
 
-heroku: https://apicoltori-se2.herokuapp.com/
+heroku: https://apicoltori-se2-project.herokuapp.com/
